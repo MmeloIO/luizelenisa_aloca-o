@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aporte Sugerido — Luiz e Lenisa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E2761;
+    --gold:#C9A84C;
+    --bg:#0A0C1A;
+    --card:#12142A;
+    --card-border:#242850;
+    --text:#EDEEF5;
+    --text-dim:#9198B8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'DM Sans',sans-serif;
+    padding:40px 20px 80px;
+    display:flex;
+    justify-content:center;
+  }
+  .wrap{width:100%;max-width:640px;}
+  header{text-align:center;margin-bottom:36px;}
+  .kicker{
+    color:var(--gold);
+    letter-spacing:2px;
+    font-size:12px;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+  h1{
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    margin:8px 0 6px;
+    color:#fff;
+  }
+  .subtitle{color:var(--text-dim);font-size:14px;}
+  .total-box{
+    background:linear-gradient(135deg, var(--navy), #141A44);
+    border:1px solid var(--gold);
+    border-radius:14px;
+    padding:22px 24px;
+    text-align:center;
+    margin-bottom:32px;
+  }
+  .total-box .label{font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:1.5px;font-weight:700;}
+  .total-box .value{font-family:'Playfair Display',serif;font-size:38px;color:#fff;margin-top:4px;}
+
+  .item{
+    background:var(--card);
+    border:1px solid var(--card-border);
+    border-left:3px solid var(--gold);
+    border-radius:10px;
+    padding:20px 22px;
+    margin-bottom:14px;
+  }
+  .item.skip{
+    border-left:3px solid #3A3F63;
+    opacity:0.55;
+  }
+  .item-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  .classe{font-size:12px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;font-weight:700;}
+  .valor{font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);}
+  .item.skip .valor{color:var(--text-dim);}
+  .ativo{
+    font-size:20px;
+    font-weight:700;
+    margin-top:6px;
+    color:#fff;
+  }
+  .ticker{
+    display:inline-block;
+    background:rgba(201,168,76,0.12);
+    color:var(--gold);
+    font-size:12px;
+    font-weight:700;
+    padding:2px 8px;
+    border-radius:5px;
+    margin-left:8px;
+    letter-spacing:0.5px;
+  }
+  .meta{
+    font-size:13px;
+    color:var(--text-dim);
+    margin-top:8px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .meta b{color:var(--text);}
+  .justificativa{
+    font-size:13px;
+    color:var(--text-dim);
+    margin-top:10px;
+    padding-top:10px;
+    border-top:1px solid var(--card-border);
+    line-height:1.5;
+  }
+  footer{
+    text-align:center;
+    margin-top:40px;
+    font-size:12px;
+    color:var(--text-dim);
+  }
+  footer .assinatura{color:var(--gold);font-weight:700;margin-top:4px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Rebalanceamento &middot; Aporte Mensal</div>
+    <h1>Aporte Sugerido</h1>
+    <div class="subtitle">Luiz e Lenisa — Planejamento Financeiro</div>
+  </header>
+
+  <div class="total-box">
+    <div class="label">Valor total do aporte</div>
+    <div class="value">R$ 1.000,00</div>
+  </div>
+
+  <div class="item">
+    <div class="item-top">
+      <span class="classe">Ações e Negócios</span>
+      <span class="valor">R$ 355,61</span>
+    </div>
+    <div class="ativo">Vamos <span class="ticker">VAMO3</span></div>
+    <div class="meta"><span>Teto de compra: <b>R$ 5,54</b></span><span>~122 ações</span></div>
+    <div class="justificativa">Maior desvio entre os ativos recomendados da classe. Valor da classe Caixa redirecionado para cá.</div>
+  </div>
+
+  <div class="item">
+    <div class="item-top">
+      <span class="classe">Ativos Internacionais</span>
+      <span class="valor">R$ 644,39</span>
+    </div>
+    <div class="ativo">iShares World <span class="ticker">WRLD11</span></div>
+    <div class="meta"><span>Sem teto de preço</span></div>
+    <div class="justificativa">Desvio de ~R$ 3.378 frente ao alvo — de longe o maior gap da classe.</div>
+  </div>
+
+  <div class="item skip">
+    <div class="item-top">
+      <span class="classe">Real Estate</span>
+      <span class="valor">R$ 0,00</span>
+    </div>
+    <div class="ativo">Aguardar</div>
+    <div class="justificativa">Classe acima do objetivo estrutural (23,6% vs. 10%) — sem aporte neste ciclo.</div>
+  </div>
+
+  <footer>
+    Estruturação de aporte conforme alocação estrutural objetivo
+    <div class="assinatura">Matheus Melo · Planejador Financeiro</div>
+  </footer>
+
+</div>
+</body>
+</html>
